@@ -52,12 +52,46 @@
   <!-- HERO -->
   <section class="hero">
     <div class="hero-carousel">
-      <div class="hero-slide active" style="background-image:url('img/harkness-01.jpg')"></div>
-      <div class="hero-slide" style="background-image:url('img/contreras-01.jpg')"></div>
-      <div class="hero-slide" style="background-image:url('img/L1102718-0512.jpg')"></div>
-      <div class="hero-slide" style="background-image:url('img/sharon-01.jpg')"></div>
-      <div class="hero-slide" style="background-image:url('img/au-01.jpg')"></div>
-      <div class="hero-slide" style="background-image:url('img/L1102904-0615.jpg')"></div>
+      <picture>
+        <source media="(max-width: 600px) and (orientation: portrait)" type="image/avif" srcset="img/hero/harkness-01-v-480.avif 480w, img/hero/harkness-01-v-750.avif 750w" sizes="110vw">
+        <source media="(max-width: 600px) and (orientation: portrait)" type="image/webp" srcset="img/hero/harkness-01-v-480.webp 480w, img/hero/harkness-01-v-750.webp 750w" sizes="110vw">
+        <source type="image/avif" srcset="img/hero/harkness-01-960.avif 960w, img/hero/harkness-01-1440.avif 1440w, img/hero/harkness-01-2000.avif 2000w" sizes="110vw">
+        <source type="image/webp" srcset="img/hero/harkness-01-960.webp 960w, img/hero/harkness-01-1440.webp 1440w, img/hero/harkness-01-2000.webp 2000w" sizes="110vw">
+        <img class="hero-slide active" src="img/hero/harkness-01-2000.webp" alt="" width="2000" height="1333" fetchpriority="high">
+      </picture>
+      <picture>
+        <source media="(max-width: 600px) and (orientation: portrait)" type="image/avif" data-srcset="img/hero/contreras-01-v-480.avif 480w, img/hero/contreras-01-v-750.avif 750w" sizes="110vw">
+        <source media="(max-width: 600px) and (orientation: portrait)" type="image/webp" data-srcset="img/hero/contreras-01-v-480.webp 480w, img/hero/contreras-01-v-750.webp 750w" sizes="110vw">
+        <source type="image/avif" data-srcset="img/hero/contreras-01-960.avif 960w, img/hero/contreras-01-1440.avif 1440w, img/hero/contreras-01-2000.avif 2000w" sizes="110vw">
+        <source type="image/webp" data-srcset="img/hero/contreras-01-960.webp 960w, img/hero/contreras-01-1440.webp 1440w, img/hero/contreras-01-2000.webp 2000w" sizes="110vw">
+        <img class="hero-slide" data-src="img/hero/contreras-01-2000.webp" alt="" width="2000" height="1333">
+      </picture>
+      <picture>
+        <source media="(max-width: 600px) and (orientation: portrait)" type="image/avif" data-srcset="img/hero/L1102718-0512-v-480.avif 480w, img/hero/L1102718-0512-v-844.avif 844w" sizes="110vw">
+        <source media="(max-width: 600px) and (orientation: portrait)" type="image/webp" data-srcset="img/hero/L1102718-0512-v-480.webp 480w, img/hero/L1102718-0512-v-844.webp 844w" sizes="110vw">
+        <source type="image/avif" data-srcset="img/hero/L1102718-0512-960.avif 960w, img/hero/L1102718-0512-1440.avif 1440w, img/hero/L1102718-0512-2000.avif 2000w" sizes="110vw">
+        <source type="image/webp" data-srcset="img/hero/L1102718-0512-960.webp 960w, img/hero/L1102718-0512-1440.webp 1440w, img/hero/L1102718-0512-2000.webp 2000w" sizes="110vw">
+        <img class="hero-slide" data-src="img/hero/L1102718-0512-2000.webp" alt="" width="2000" height="1500">
+      </picture>
+      <picture>
+        <source media="(max-width: 600px) and (orientation: portrait)" type="image/avif" data-srcset="img/hero/sharon-01-v-480.avif 480w, img/hero/sharon-01-v-764.avif 764w" sizes="110vw">
+        <source media="(max-width: 600px) and (orientation: portrait)" type="image/webp" data-srcset="img/hero/sharon-01-v-480.webp 480w, img/hero/sharon-01-v-764.webp 764w" sizes="110vw">
+        <source type="image/avif" data-srcset="img/hero/sharon-01-960.avif 960w, img/hero/sharon-01-1440.avif 1440w, img/hero/sharon-01-2000.avif 2000w" sizes="110vw">
+        <source type="image/webp" data-srcset="img/hero/sharon-01-960.webp 960w, img/hero/sharon-01-1440.webp 1440w, img/hero/sharon-01-2000.webp 2000w" sizes="110vw">
+        <img class="hero-slide" data-src="img/hero/sharon-01-2000.webp" alt="" width="2040" height="1358">
+      </picture>
+      <picture>
+        <source type="image/avif" data-srcset="img/hero/au-01-960.avif 960w, img/hero/au-01-1440.avif 1440w, img/hero/au-01-2000.avif 2000w" sizes="110vw">
+        <source type="image/webp" data-srcset="img/hero/au-01-960.webp 960w, img/hero/au-01-1440.webp 1440w, img/hero/au-01-2000.webp 2000w" sizes="110vw">
+        <img class="hero-slide" data-src="img/hero/au-01-2000.webp" alt="" width="2000" height="1322">
+      </picture>
+      <picture>
+        <source media="(max-width: 600px) and (orientation: portrait)" type="image/avif" data-srcset="img/hero/L1102904-0615-v-480.avif 480w, img/hero/L1102904-0615-v-844.avif 844w" sizes="110vw">
+        <source media="(max-width: 600px) and (orientation: portrait)" type="image/webp" data-srcset="img/hero/L1102904-0615-v-480.webp 480w, img/hero/L1102904-0615-v-844.webp 844w" sizes="110vw">
+        <source type="image/avif" data-srcset="img/hero/L1102904-0615-960.avif 960w, img/hero/L1102904-0615-1440.avif 1440w, img/hero/L1102904-0615-2000.avif 2000w" sizes="110vw">
+        <source type="image/webp" data-srcset="img/hero/L1102904-0615-960.webp 960w, img/hero/L1102904-0615-1440.webp 1440w, img/hero/L1102904-0615-2000.webp 2000w" sizes="110vw">
+        <img class="hero-slide" data-src="img/hero/L1102904-0615-2000.webp" alt="" width="2000" height="1500">
+      </picture>
     </div>
     <div class="hero-vignette"></div>
     <div class="hero-content">
@@ -283,7 +317,7 @@
   <footer>
   </div>
   <div class="footer-brand">
-    <img src="img/-vspf-logowide-02.png" alt="Vancouver Street Photography Festival">
+    <img src="img/vspf-logo-wide-02.png" alt="Vancouver Street Photography Festival">
     <!-- <small>Vancouver Street Photo Festival &middot; June 2027</small> -->
     <small>Produced by the Vancouver Street Photography Festival Society &middot; 2555 Trinity St., Vancouver, B.C., Canada</small>
     <small>Non-profit incorporation No. S0084372</small>

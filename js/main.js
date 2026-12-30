@@ -61,15 +61,34 @@ if (ticker && tickerWrap) {
   tickerWrap.addEventListener('mouseleave', () => ticker.style.animationPlayState = 'running');
 }
 
-// Hero carousel
+// Hero carousel: each later slide is downloaded only just before it is shown
 const slides = document.querySelectorAll('.hero-slide');
 if (slides.length > 1) {
   let current = 0;
-  setInterval(() => {
-    slides[current].classList.remove('active');
-    current = (current + 1) % slides.length;
-    slides[current].classList.add('active');
-  }, 5000);
+
+  const load = img => {
+    img.parentElement.querySelectorAll('[data-srcset]').forEach(source => {
+      source.srcset = source.dataset.srcset;
+      source.removeAttribute('data-srcset');
+    });
+    if (img.dataset.src) {
+      img.src = img.dataset.src;
+      img.removeAttribute('data-src');
+    }
+  };
+
+  window.addEventListener('load', () => {
+    load(slides[1]);
+    setInterval(() => {
+      const next = (current + 1) % slides.length;
+      // wait for the next image rather than fading to a blank slide
+      if (!slides[next].complete) return;
+      slides[current].classList.remove('active');
+      slides[next].classList.add('active');
+      current = next;
+      load(slides[(current + 1) % slides.length]);
+    }, 5000);
+  });
 }
 
 // MailerLite form handled via Universal script in <head>
