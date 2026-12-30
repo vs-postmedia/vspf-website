@@ -8,7 +8,7 @@
   <link rel="preload" href="fonts/Barlow-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/BarlowCondensed-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
-  <script defer src="https://zeffy-scripts.s3.ca-central-1.amazonaws.com/embed-form-script.min.js"></script>
+  <!-- <script defer src="https://zeffy-scripts.s3.ca-central-1.amazonaws.com/embed-form-script.min.js"></script> -->
 </head>
 
 <!-- GOOGLE ANALYTICS -->
@@ -19,7 +19,6 @@
   gtag('js', new Date());
 </script>
 <body>
-
   <!-- NAV -->
   <nav>
     <a href="#" class="nav-logo"><img src="img/vspf-logo-wide-02.png" alt="Vancouver Street Photography Festival"></a>
@@ -29,7 +28,7 @@
       <li><a href="pages/events.html">Events</a></li>
       <li><a href="#notify">Stay Informed</a></li>
     </ul>
-    <button class="btn btn-accent nav-donate" zeffy-form-link="https://www.zeffy.com/embed/donation-form/festival-launch-fundraiser?modal=true">Donate</button>
+    <button type="button" class="btn btn-accent nav-donate" data-donate>Donate</button>
     <button class="nav-hamburger" aria-label="Toggle menu" aria-expanded="false">
       <span></span>
       <span></span>
@@ -44,7 +43,7 @@
       <li><a href="#open-call">Open Call</a></li>
       <li><a href="pages/events.html">Events</a></li>
       <li><a href="#notify">Stay Informed</a></li>
-      <li><button class="btn btn-accent" zeffy-form-link="https://www.zeffy.com/embed/donation-form/festival-launch-fundraiser?modal=true">Donate</button></li>
+      <li><button type="button" class="btn btn-accent" data-donate>Donate</button></li>
     </ul>
   </div>
 
@@ -327,7 +326,11 @@
   </div>
   </footer>
 
-
+  <dialog id="donate" style="margin:auto;width:min(600px,95vw);height:90vh;padding:0">
+    <form method="dialog"><button>Close</button></form>
+    <iframe title="Donation form" allow="payment"
+      style="width:100%;height:calc(100% - 2rem);border:0"></iframe>
+  </dialog>
   <script src="js/main.js"></script>
 </body>
 </html>

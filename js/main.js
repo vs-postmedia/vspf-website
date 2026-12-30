@@ -90,6 +90,8 @@ if (slides.length > 1) {
     }, 5000);
   });
 
+
+  // ZEFFY SIGNUP FORM
   const signup = document.querySelector('#zeffy-signup-form');
   if (signup) {
     const observer = new IntersectionObserver(([entry]) => {
@@ -107,5 +109,15 @@ if (slides.length > 1) {
     observer.observe(signup);
   }
 }
+
+  // ZEFFY DONATION FORM
+  const dialog = document.querySelector('#donate');
+  document.querySelectorAll('[data-donate]').forEach(button => {
+    button.addEventListener('click', () => {
+      const frame = dialog.querySelector('iframe');
+      if (!frame.src) frame.src = 'https://www.zeffy.com/embed/donation-form/festival-launch-fundraiser';
+      dialog.showModal();
+    });
+  });
 
 // MailerLite form handled via Universal script in <head>
