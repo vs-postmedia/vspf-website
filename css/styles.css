@@ -233,7 +233,7 @@ nav {
 
 .hero-title .line-city   { display: block; color: var(--white); }
 .hero-title .line-street { display: block; color: var(--white); }
-.hero-title .line-photo  { display: block; color: var(--dim); }
+.hero-title .line-photo  { display: block; color: var(--accent); }
 .hero-title .line-fest   { display: block; color: var(--white); }
 
 .hero-meta {

@@ -89,6 +89,23 @@ if (slides.length > 1) {
       load(slides[(current + 1) % slides.length]);
     }, 5000);
   });
+
+  const signup = document.querySelector('#zeffy-signup-form');
+  if (signup) {
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      observer.disconnect();
+      const script = document.createElement('script');
+      script.src = 'https://www.zeffy.com/embed/v2/zeffy-embed.js';
+      script.onerror = () => {
+        signup.querySelector('[data-zeffy-embed-fallback]').style.display = 'block';
+        signup.querySelectorAll('iframe[data-zeffy-embed-src]')
+          .forEach(f => f.src = f.dataset.zeffyEmbedSrc);
+      };
+      document.body.appendChild(script);
+    }, { rootMargin: '600px' });
+    observer.observe(signup);
+  }
 }
 
 // MailerLite form handled via Universal script in <head>
